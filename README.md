@@ -1,6 +1,6 @@
-## Hi, I'm Patrick :raising_hand_man:
+## Welcome, I'm Patrick :raising_hand_man:
 
- — a backend engineer with 7+ years of experience building scalable cloud services in Java. 
+ — Fullstack engineer with 7+ years of experience building scalable cloud services in Java. 
 
 ## 🚀 What I do
 
