@@ -1,11 +1,11 @@
 ## Welcome, I'm Patrick :raising_hand_man:
 
- — Fullstack engineer with 7+ years of experience building scalable cloud services in Java. 
+ — Fullstack engineer with 6+ years of experience building scalable cloud services in Java. 
 
 ## 🚀 What I do
 
 - 🌐 Build microservices with Spring Boot & Java
-- ☁️ Design cloud infrastructure on AWS
+- ☁️ Monitoring and Analyzing cloud infrastructure on AWS
 - 🧩 Explore system design and architecture
 - 🛠️ Automate workflows with Docker & Terraform
 
